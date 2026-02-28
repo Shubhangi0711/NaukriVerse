@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* SUBTLE GLOW BACKGROUND */
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(212,175,55,0.15), transparent);
+  top: -200px;
+  left: -200px;
+  z-index: -1;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  backdrop-filter: blur(10px);
+  background: rgba(0,0,0,0.6);
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.navbar h2 {
+  color: #D4AF37;
+}
+
+.navbar button {
+  background: none;
+  border: none;
+  color: white;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar button:hover {
+  color: #D4AF37;
+}
+
+/* SECTIONS */
+.section {
+  display: none;
+  padding: 60px;
+  text-align: center;
+}
+
+.active {
+  display: block;
+}
+
+/* HERO */
+.hero h1 {
+  font-size: 65px;
+  background: linear-gradient(to right, #D4AF37, #fff);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  color: #aaa;
+  font-size: 18px;
+}
+
+/* BUTTON */
+.gold-btn {
+  background: linear-gradient(45deg, #D4AF37, #f5d76e);
+  border: none;
+  padding: 12px 28px;
+  margin-top: 25px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(212,175,55,0.5);
+  transition: 0.3s;
+}
+
+.gold-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 30px rgba(212,175,55,0.9);
+}
+
+/* RADAR */
+.radar-container {
+  margin: 60px auto;
+  padding: 25px;
+  width: 320px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.radar {
+  width: 200px;
+  height: 200px;
+  border: 2px solid #D4AF37;
+  border-radius: 50%;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 0 25px rgba(212,175,55,0.2);
+}
+
+.scan {
+  width: 100%;
+  height: 100%;
+  background: conic-gradient(#D4AF37 0deg, transparent 60deg);
+  animation: spin 2s linear infinite;
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* CONTROLS */
+.controls {
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 12px;
+  margin: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #111;
+  color: white;
+}
+
+/* JOB CARDS */
+.job-card {
+  background: rgba(255,255,255,0.04);
+  margin: 20px auto;
+  padding: 22px;
+  border-radius: 14px;
+  width: 60%;
+  transition: 0.3s;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid rgba(212,175,55,0.5);
+  box-shadow: 0 0 25px rgba(212,175,55,0.2);
+}
+
+.job-card h3 {
+  color: #D4AF37;
+}
+
+/* SAVE BUTTON */
+.save-btn {
+  background: transparent;
+  color: white;
+  border: 1px solid #D4AF37;
+  padding: 8px 12px;
+  margin-top: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.save-btn:hover {
+  background: #D4AF37;
+  color: black;
+}
